@@ -20,7 +20,7 @@ Um projeto simples feito com HTML, CSS e JavaScript para adicionar amigos e sort
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/yakiamto/amigo-secreto-js.git
+   git clone (https://github.com/Yakiamto/Challenge-Amigo-Secreto-main)
 
 Abra o arquivo index.html em qualquer navegador.
 
@@ -44,5 +44,6 @@ Arrays em JavaScript
 Eventos de teclado e clique
 
 Validações básicas
+
 
 Feito com 💻 e ☕ por yakiamto
